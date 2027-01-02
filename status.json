@@ -1,0 +1,21 @@
+{
+  "generated": 1798907111,
+  "age_minutes": 0,
+  "valid_until": 1798928711,
+  "seq": 1798907113,
+  "servers": 65,
+  "vantages": [
+    "g2",
+    "g1",
+    "g3"
+  ],
+  "by_country": {
+    "DE": 65
+  },
+  "by_protocol": {
+    "VLESS": 30,
+    "VMess": 16,
+    "Shadowsocks": 19
+  },
+  "avg_score": 62.1
+}
